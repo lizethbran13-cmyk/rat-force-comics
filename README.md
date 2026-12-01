@@ -11,7 +11,7 @@ The workflow in `.github/workflows/pages.yml` publishes the repository root when
 1. Open **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 
-The next push to `main` (or the **Deploy GitHub Pages** action, run by hand) publishes the site.
+The next push to `main` publishes the site. Upload and deploy are separate jobs so the Pages artifact is ready before deploy starts. If a run fails before Pages is switched to GitHub Actions, turn that source on and run **Deploy GitHub Pages** again from the Actions tab.
 
 If you would rather not use Actions: set **Source** to **Deploy from a branch**, branch **main**, folder **/ (root)**. A `.nojekyll` file is already in the root so Jekyll will not rewrite the files. Use only one of these two methods. If you deploy from the branch, disable `.github/workflows/pages.yml` so both do not try to publish.
 
