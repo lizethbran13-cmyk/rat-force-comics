@@ -1,0 +1,34 @@
+{
+  "series": [
+    {
+      "id": "rat-force",
+      "title": "Rat Force",
+      "description": "Three pet rats with capes and big hearts: Captain Whiskers (Luna), the one-eyed Rogue (Pi-rat) and the Brain (Snowie) protect their desert home and their friends Candy, Torty and the orange tabby next door. New issue every other Friday.",
+      "cover": "comics/rat-force-001/cover.jpg"
+    }
+  ],
+  "comics": [
+    {
+      "id": "rat-force-001",
+      "series": "rat-force",
+      "issue": 1,
+      "title": "The Runaway Star",
+      "releaseDate": "2026-12-04",
+      "price": 0,
+      "cover": "comics/rat-force-001/cover.jpg",
+      "description": "The Christmas tree's golden star has vanished! Rat Force follows a glitter trail through the living room and out into the desert night, where Pi-rat's daring swing, a spoon catapult and an unlikely new friend save the holidays.",
+      "status": "released"
+    },
+    {
+      "id": "rat-force-002",
+      "series": "rat-force",
+      "issue": 2,
+      "title": "Snowie's Snow Day (working title)",
+      "releaseDate": "2026-12-18",
+      "price": 100,
+      "cover": null,
+      "description": "Coming soon",
+      "status": "upcoming"
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+ "id": "rat-force-001",
+ "title": "The Runaway Star",
+ "pages": [
+  {
+   "image": "comics/rat-force-001/p01.jpg",
+   "bubbles": [
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Decorating night at the Rat Force house...",
+     "x": 2,
+     "y": 1.5,
+     "w": 34,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Boy",
+     "text": "Mom! The star for the top of the tree is GONE!",
+     "x": 62,
+     "y": 2,
+     "w": 35,
+     "tail": {
+      "x": 47,
+      "y": 16
+     }
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Not one twinkle left on top.",
+     "x": 2,
+     "y": 38,
+     "w": 28,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "GASP!",
+     "x": 60,
+     "y": 37.5,
+     "w": 24,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "A missing star? Not on OUR watch.",
+     "x": 32,
+     "y": 60.5,
+     "w": 32,
+     "tail": {
+      "x": 52,
+      "y": 69
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Rat Force!",
+     "x": 20,
+     "y": 91,
+     "w": 60,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p02.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Cage door's open, mateys! Yo-ho!",
+     "x": 2,
+     "y": 1.5,
+     "w": 30,
+     "tail": {
+      "x": 27,
+      "y": 8
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Cape on.",
+     "x": 35,
+     "y": 35.5,
+     "w": 13,
+     "tail": {
+      "x": 34.5,
+      "y": 44
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Click!",
+     "x": 85,
+     "y": 35,
+     "w": 14,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Rat Force, assemble!",
+     "x": 15,
+     "y": 91,
+     "w": 70,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p03.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Goggle scan... glitter detected!",
+     "x": 33,
+     "y": 27,
+     "w": 15.5,
+     "tail": {
+      "x": 32,
+      "y": 23
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Sniff sniff... smells SPARKLY!",
+     "x": 79,
+     "y": 28,
+     "w": 20,
+     "tail": {
+      "x": 79,
+      "y": 24
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "The trail leads to Candy's bed!",
+     "x": 36,
+     "y": 43,
+     "w": 30,
+     "tail": {
+      "x": 30,
+      "y": 51
+     }
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Rat Force follows the sparkle trail...",
+     "x": 25,
+     "y": 93.5,
+     "w": 50,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p04.jpg",
+   "bubbles": [
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Candy's bed... EMPTY!",
+     "x": 2,
+     "y": 1,
+     "w": 30,
+     "tail": null
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "And the doggy door is still swinging!",
+     "x": 52,
+     "y": 41.5,
+     "w": 40,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Too many presents! We'll never climb all that!",
+     "x": 2,
+     "y": 51.5,
+     "w": 32,
+     "tail": {
+      "x": 43,
+      "y": 77
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Who needs to climb... when ye can SWING?",
+     "x": 52,
+     "y": 51.5,
+     "w": 22,
+     "tail": {
+      "x": 64,
+      "y": 62
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p05.jpg",
+   "bubbles": [
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Yo-ho-HOOO!",
+     "x": 2,
+     "y": 2,
+     "w": 32,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "I can't look!",
+     "x": 36,
+     "y": 38,
+     "w": 12.5,
+     "tail": {
+      "x": 33,
+      "y": 45
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "His angle is all WRONG!",
+     "x": 51,
+     "y": 38,
+     "w": 13.5,
+     "tail": {
+      "x": 63.5,
+      "y": 46
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "SNAP!",
+     "x": 62,
+     "y": 69,
+     "w": 18,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Uh-oh... SNACK ATTACK!",
+     "x": 2,
+     "y": 69,
+     "w": 25,
+     "tail": {
+      "x": 27,
+      "y": 74
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p06.jpg",
+   "bubbles": [
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "CRUNCH-POP!",
+     "x": 58,
+     "y": 2,
+     "w": 34,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Best. Landing. EVER.",
+     "x": 1,
+     "y": 91,
+     "w": 30,
+     "tail": {
+      "x": 18,
+      "y": 86
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Ha! You look like a popcorn snowman!",
+     "x": 34,
+     "y": 56,
+     "w": 31,
+     "tail": {
+      "x": 52,
+      "y": 69
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Thank ye, thank ye!",
+     "x": 74,
+     "y": 56,
+     "w": 25,
+     "tail": {
+      "x": 80,
+      "y": 63.5
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p07.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Into the backyard, team!",
+     "x": 2,
+     "y": 1,
+     "w": 30,
+     "tail": {
+      "x": 26,
+      "y": 12.5
+     }
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Look who has the star...",
+     "x": 76,
+     "y": 1,
+     "w": 23,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "WOOF!",
+     "x": 2,
+     "y": 52,
+     "w": 22,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Candy, NO!",
+     "x": 51,
+     "y": 52,
+     "w": 18,
+     "tail": {
+      "x": 73,
+      "y": 72
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "WHOOSH!",
+     "x": 80,
+     "y": 54,
+     "w": 18,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p08.jpg",
+   "bubbles": [
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Up, up, up... and STUCK!",
+     "x": 2,
+     "y": 18,
+     "w": 18,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Whimper...",
+     "x": 77,
+     "y": 18,
+     "w": 22,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "That cactus is SUPER tall! And SPIKY!",
+     "x": 72,
+     "y": 52,
+     "w": 27,
+     "tail": {
+      "x": 89,
+      "y": 74
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Then we go up. Together.",
+     "x": 44,
+     "y": 58,
+     "w": 22,
+     "tail": {
+      "x": 55,
+      "y": 71.5
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p09.jpg",
+   "bubbles": [
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Then... a pair of glowing green eyes!",
+     "x": 2,
+     "y": 1,
+     "w": 34,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Cat",
+     "text": "Um... hi?",
+     "x": 52,
+     "y": 3,
+     "w": 13,
+     "tail": {
+      "x": 66,
+      "y": 10
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Back, ye cheese-stealin' scallywag!",
+     "x": 27,
+     "y": 51.5,
+     "w": 22,
+     "tail": {
+      "x": 28,
+      "y": 58
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Easy, Pi-rat. Let's hear him out.",
+     "x": 52,
+     "y": 51.5,
+     "w": 30,
+     "tail": {
+      "x": 76,
+      "y": 61
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p10.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Cat",
+     "text": "I saw the star fly! I want to help.",
+     "x": 33,
+     "y": 0.3,
+     "w": 34,
+     "tail": {
+      "x": 52,
+      "y": 6.5
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Spoon catapult! Simple science!",
+     "x": 34,
+     "y": 38.5,
+     "w": 15,
+     "tail": {
+      "x": 33,
+      "y": 45
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Launch ME! I was born to fly!",
+     "x": 51,
+     "y": 50,
+     "w": 13,
+     "tail": {
+      "x": 64,
+      "y": 54
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Everybody gets a job. Rat Force, on three!",
+     "x": 1,
+     "y": 87,
+     "w": 24,
+     "tail": {
+      "x": 24,
+      "y": 84
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p11.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Spoon locked. Angle: perfect.",
+     "x": 2,
+     "y": 1,
+     "w": 26,
+     "tail": {
+      "x": 21,
+      "y": 13
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Ready for liftoff, Cap'n!",
+     "x": 51,
+     "y": 1,
+     "w": 22,
+     "tail": {
+      "x": 65,
+      "y": 13
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Aim for the star!",
+     "x": 78,
+     "y": 1,
+     "w": 20,
+     "tail": {
+      "x": 88,
+      "y": 14
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Cat",
+     "text": "One... two... THREE!",
+     "x": 2,
+     "y": 51.5,
+     "w": 18,
+     "tail": {
+      "x": 20,
+      "y": 60
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "WHOOOSH!",
+     "x": 51,
+     "y": 52,
+     "w": 22,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p12.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Got it! Ouch... pokey!",
+     "x": 33,
+     "y": 1,
+     "w": 15.5,
+     "tail": {
+      "x": 30,
+      "y": 11
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Gulp!",
+     "x": 85,
+     "y": 3,
+     "w": 14,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Jump, Pi-rat! We've got you!",
+     "x": 62,
+     "y": 60,
+     "w": 36,
+     "tail": {
+      "x": 69,
+      "y": 53.5
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Wheeee!",
+     "x": 66,
+     "y": 70,
+     "w": 26,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p13.jpg",
+   "bubbles": [
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "BOING!",
+     "x": 2,
+     "y": 2,
+     "w": 20,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Best. Team. EVER.",
+     "x": 51,
+     "y": 1,
+     "w": 22,
+     "tail": {
+      "x": 58,
+      "y": 15
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Snowie",
+     "text": "Mission accomplished!",
+     "x": 75,
+     "y": 1,
+     "w": 24,
+     "tail": {
+      "x": 86,
+      "y": 16
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Cat",
+     "text": "See ya, Rat Force! Merry Christmas!",
+     "x": 32,
+     "y": 51,
+     "w": 17,
+     "tail": {
+      "x": 30,
+      "y": 61
+     }
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Home again, home again!",
+     "x": 60,
+     "y": 51.5,
+     "w": 39,
+     "tail": null
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p14.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Boy",
+     "text": "Hey! How did YOU get down here?",
+     "x": 27,
+     "y": 1,
+     "w": 22,
+     "tail": {
+      "x": 14,
+      "y": 18
+     }
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "Back on top!",
+     "x": 51,
+     "y": 1,
+     "w": 11,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Shimmer!",
+     "x": 3,
+     "y": 37,
+     "w": 26,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Boy",
+     "text": "Mom! The star is BACK!",
+     "x": 66,
+     "y": 37,
+     "w": 30,
+     "tail": null
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Psst... nobody tell 'em it was us.",
+     "x": 37,
+     "y": 90,
+     "w": 36,
+     "tail": {
+      "x": 34,
+      "y": 86
+     }
+    }
+   ]
+  },
+  {
+   "image": "comics/rat-force-001/p15.jpg",
+   "bubbles": [
+    {
+     "type": "speech",
+     "speaker": "Luna",
+     "text": "Great job tonight, team.",
+     "x": 2,
+     "y": 1,
+     "w": 28,
+     "tail": {
+      "x": 14,
+      "y": 12.5
+     }
+    },
+    {
+     "type": "speech",
+     "speaker": "Pi-rat",
+     "text": "Next mission... I'm SO flying again.",
+     "x": 52,
+     "y": 40,
+     "w": 46,
+     "tail": {
+      "x": 66,
+      "y": 36
+     }
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Zzz...",
+     "x": 30,
+     "y": 58,
+     "w": 14,
+     "tail": null
+    },
+    {
+     "type": "sfx",
+     "speaker": null,
+     "text": "Purrr...",
+     "x": 52,
+     "y": 52,
+     "w": 16,
+     "tail": null
+    },
+    {
+     "type": "caption",
+     "speaker": null,
+     "text": "THE END... for now!",
+     "x": 52,
+     "y": 93,
+     "w": 30,
+     "tail": null
+    }
+   ]
+  }
+ ]
+}
