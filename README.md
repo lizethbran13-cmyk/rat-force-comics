@@ -27,7 +27,7 @@ Then open <http://127.0.0.1:4173>. Paths are relative, so the site also works wh
 
 - **Home** shows the latest readable issue, the next Rat Force Fridays, and the series list.
 - **Shelf** is a 3D shelf. Swipe to pan, then tap a book to pull it into the reader.
-- **Reader** is a lit 3D book. Drag to orbit the closed comic, tap to open it, and swipe to curl a page around the spine. **Straight on** snaps to a flat reading view. **Panels** zooms into a band of the page. **Full screen** uses the browser full-screen mode.
+- **Reader** is a lit 3D book. Drag to orbit the closed comic, tap to open it, and swipe to curl a page around the spine. **Straight on** snaps to a flat reading view. **Panels** zooms into a band of the page. **Read Only** shows the same pages flat, with speech bubbles as HTML. The choice is remembered. If WebGL is missing, Read Only is used. **Full screen** uses the browser full-screen mode.
 - The header carries a beta mark, and the first visit after the Grok Comics update opens What's New. A daily visit adds 5 Redo Points. Reading streaks and badges add a few more. Star Swing is the fourth arcade game.
 - **Shop** sells comics and 3D accessories for Redo Points.
 - **Arcade** has Cheese Catch, Maze Run, and Roof Runner.
