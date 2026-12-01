@@ -1,7 +1,14 @@
 import * as THREE from "three";
 
 function mat(color, extra = {}) {
-  return new THREE.MeshStandardMaterial({ color, roughness: 0.48, metalness: 0.04, ...extra });
+  return new THREE.MeshPhysicalMaterial({
+    color,
+    roughness: 0.42,
+    metalness: extra.metalness || 0.04,
+    clearcoat: 0.35,
+    clearcoatRoughness: 0.28,
+    ...extra,
+  });
 }
 
 function makeRat(kind) {
@@ -276,13 +283,29 @@ export function mountView(canvas, { item, character, tick } = {}) {
   observer.observe(canvas);
   resize();
 
+  let dragging = false;
+  let lastX = 0;
+  root.userData.yaw = 0;
+  canvas.style.touchAction = "none";
+  canvas.addEventListener("pointerdown", (event) => {
+    dragging = true;
+    lastX = event.clientX;
+    canvas.setPointerCapture?.(event.pointerId);
+  });
+  canvas.addEventListener("pointermove", (event) => {
+    if (!dragging) return;
+    root.userData.yaw += (event.clientX - lastX) * 0.01;
+    lastX = event.clientX;
+  });
+  canvas.addEventListener("pointerup", () => { dragging = false; });
+  canvas.addEventListener("pointercancel", () => { dragging = false; });
+
   const loop = (time) => {
     if (!alive) return;
+    if (!dragging) root.userData.yaw += 0.01;
     if (tick) tick(root, time);
-    else {
-      root.rotation.y = time * 0.001;
-      root.rotation.x = Math.sin(time * 0.0007) * 0.12;
-    }
+    else root.rotation.x = Math.sin(time * 0.0007) * 0.18;
+    root.rotation.y = root.userData.yaw;
     renderer.render(scene, camera);
     requestAnimationFrame(loop);
   };

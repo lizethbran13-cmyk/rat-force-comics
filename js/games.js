@@ -616,3 +616,111 @@ export function mountRunner(canvas, { onEnd }) {
 
   return { destroy: () => { stop(); view.destroy(); }, jump };
 }
+
+export function mountStar(canvas, { onEnd }) {
+  const view = prep(canvas);
+  const state = {
+    started: false,
+    over: false,
+    time: 40,
+    score: 0,
+    stars: [],
+    spawn: 0.4,
+  };
+  const tap = () => {
+    if (state.over) return;
+    state.started = true;
+    const { width, height } = view.size();
+    const angle = Math.sin(performance.now() / 420) * 0.9;
+    const rx = width * 0.5 + Math.sin(angle) * width * 0.34;
+    const ry = height * 0.42 + Math.cos(angle) * 20;
+    const hit = state.stars.find((star) => !star.got && Math.hypot(star.x - rx, star.y - ry) < 46);
+    if (hit) {
+      hit.got = true;
+      state.score += hit.gold ? 25 : 10;
+      tone(hit.gold ? 880 : 640);
+    } else tone(180);
+  };
+  canvas.addEventListener("pointerdown", tap);
+  const stop = loop((dt) => {
+    const { width, height } = view.size();
+    const ctx = view.ctx;
+    if (state.started && !state.over) {
+      state.time -= dt;
+      state.spawn -= dt;
+      if (state.spawn <= 0) {
+        state.spawn = 0.7;
+        state.stars.push({
+          x: width * (0.2 + Math.random() * 0.6),
+          y: height * (0.22 + Math.random() * 0.35),
+          gold: Math.random() > 0.82,
+          got: false,
+        });
+      }
+      if (state.time <= 0) {
+        state.over = true;
+        onEnd(state.score);
+      }
+    }
+    const sky = ctx.createLinearGradient(0, 0, 0, height);
+    sky.addColorStop(0, "#14205c");
+    sky.addColorStop(1, "#ff8a3d");
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, width, height);
+    ctx.fillStyle = "#fff6c2";
+    ctx.beginPath();
+    ctx.arc(width * 0.78, height * 0.16, 28, 0, Math.PI * 2);
+    ctx.fill();
+    const angle = Math.sin(performance.now() / 420) * 0.9;
+    const pivotX = width * 0.5;
+    const pivotY = height * 0.12;
+    const rx = pivotX + Math.sin(angle) * width * 0.34;
+    const ry = height * 0.42;
+    ctx.strokeStyle = "#f4efe4";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(pivotX, pivotY);
+    ctx.lineTo(rx, ry);
+    ctx.stroke();
+    for (const star of state.stars) {
+      if (star.got) continue;
+      ctx.fillStyle = star.gold ? "#fff1a8" : "#ffc400";
+      ctx.beginPath();
+      ctx.arc(star.x, star.y, star.gold ? 16 : 11, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.fillStyle = "#7a5a48";
+    ctx.beginPath();
+    ctx.arc(rx, ry, 18, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#111";
+    ctx.beginPath();
+    ctx.arc(rx - 6, ry - 2, 6, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#e23b3b";
+    ctx.beginPath();
+    ctx.moveTo(rx - 8, ry + 8);
+    ctx.lineTo(rx - 26, ry + 28);
+    ctx.lineTo(rx, ry + 16);
+    ctx.fill();
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, width, 36);
+    ctx.fillStyle = "#fff";
+    ctx.font = "700 16px Outfit, sans-serif";
+    ctx.fillText(`Score ${state.score}`, 12, 24);
+    ctx.fillText(`${Math.max(0, Math.ceil(state.time))}s`, width - 48, 24);
+    if (!state.started) {
+      ctx.fillStyle = "rgba(0,0,0,0.45)";
+      ctx.fillRect(0, height * 0.55, width, 64);
+      ctx.fillStyle = "#fff";
+      ctx.font = "700 20px Outfit, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("Tap when he meets a star", width / 2, height * 0.55 + 40);
+      ctx.textAlign = "left";
+    }
+  });
+  return () => {
+    stop();
+    view.destroy();
+  };
+}

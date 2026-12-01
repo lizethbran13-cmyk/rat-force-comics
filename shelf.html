@@ -11,6 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
+  </script>
 </head>
 <body class="">
   <header class="bar">
@@ -26,10 +29,10 @@
     <section class="hero">
       <p class="kicker">Bookshelf</p>
       <h1>The shelf</h1>
-      <p class="lede">Covers stand up like real books. Tap one to lift it and open the issue.</p>
-      <p class="shelf-note" id="shelf-note">The sample issue stays here until a real comic is on the shelf.</p>
+      <p class="lede">A real shelf. Swipe to look along it. Tap a book and it comes off the shelf.</p>
+      <p class="shelf-note" id="shelf-note">The sample issue stays filed away once a real comic is here.</p>
     </section>
-    <div id="bays" class="bays"></div>
+    <canvas id="shelf-view" class="stage-3d" aria-label="3D bookshelf"></canvas>
   </main>
   <footer class="foot">Rat Force Comics · Made for David and his family</footer>
   <script type="module" src="js/shelf.js"></script>

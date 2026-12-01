@@ -67,12 +67,72 @@ button { cursor: pointer; }
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--display);
   font-size: 30px;
   line-height: 1;
   letter-spacing: 0.5px;
   text-decoration: none;
   margin-right: auto;
+}
+
+.beta {
+  padding: 3px 6px;
+  border: 1px solid #ffc400;
+  color: #ffc400;
+  font-family: var(--font);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.news-btn {
+  min-width: 52px;
+  min-height: 44px;
+  background: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.news {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  overflow: auto;
+  background: #000;
+  color: #fff;
+  padding: calc(28px + env(safe-area-inset-top)) 20px 40px;
+}
+
+.news[hidden] { display: none; }
+
+.news-list { list-style: none; margin: 0 0 18px; padding: 0; }
+
+.news-list li {
+  display: grid;
+  gap: 4px;
+  padding: 12px 0;
+  border-top: 1px solid #fff;
+}
+
+.stage-3d {
+  width: 100%;
+  height: min(68dvh, 640px);
+  display: block;
+  background: #000;
+  touch-action: none;
+}
+
+.reader-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
 }
 
 .bar-links {
@@ -469,16 +529,15 @@ a.series-card:hover { transform: translateY(-3px); }
 }
 
 .reader .bar { position: static; }
+.reader .controls { position: relative; z-index: 65; background: #000; }
 
 .reader-stage {
   flex: 1;
   min-height: 0;
-  display: grid;
-  place-items: center;
-  perspective: 1800px;
+  position: relative;
   overflow: hidden;
   touch-action: none;
-  position: relative;
+  background: #000;
 }
 
 .book {
@@ -833,6 +892,9 @@ textarea { min-height: 140px; resize: vertical; }
 }
 
 @media (max-width: 719px) {
+  .brand { font-size: 22px; }
+  .news-btn, .menu-btn { min-width: 44px; padding: 0 8px; }
+  .points { padding: 0 8px; }
   .points-label {
     position: absolute;
     width: 1px;

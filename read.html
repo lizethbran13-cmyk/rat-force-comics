@@ -11,6 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
+  </script>
 </head>
 <body class="reader-body">
   <div class="reader">
@@ -25,24 +28,14 @@
   </div>
     <div class="reader-stage">
       <p class="sample-flag" data-sample hidden>SAMPLE</p>
-      <div class="book" id="book">
-        <div class="zoom-layer">
-          <div class="sheet under" id="under"></div>
-          <div class="leaf" id="leaf">
-            <div class="face front">
-              <div class="sheet" id="front"></div>
-              <div class="shade"></div>
-            </div>
-            <div class="face back"><div class="paper"></div></div>
-          </div>
-        </div>
-      </div>
+      <canvas id="view" aria-label="3D comic book"></canvas>
     </div>
     <div class="controls">
-      <p class="hint">Swipe to turn. Drag up or down to tilt.</p>
+      <p class="hint">Drag to orbit. Tap the book to open it. Swipe or tap a side to curl the page.</p>
       <button class="btn ghost" type="button" data-prev>Previous</button>
       <span class="count" data-count>1 / 1</span>
       <button class="btn ghost" type="button" data-next>Next</button>
+      <button class="btn ghost" type="button" data-straight>Straight on</button>
       <button class="btn ghost" type="button" data-zoom>Panels</button>
       <button class="btn ghost" type="button" data-full>Full screen</button>
       <a class="btn ghost" href="shelf.html">Shelf</a>

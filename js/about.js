@@ -40,7 +40,7 @@ function tick(model, time) {
   parts.goggles.visible = parts.kind === "snow";
   if (parts.glass) parts.glass.emissiveIntensity = parts.kind === "snow" && fancyGoggles ? 1.4 : 0.35;
   model.position.y = Math.sin(time * 0.0022) * 0.05;
-  model.rotation.y = Math.sin(time * 0.0008) * 0.7;
+  model.userData.yaw = (model.userData.yaw || 0);
   parts.earL.rotation.z = Math.sin(time * 0.004) * 0.12;
   parts.earR.rotation.z = Math.sin(time * 0.004 + 0.4) * -0.12;
   const blink = Math.sin(time * 0.0025) > 0.985 ? 0.08 : 1;

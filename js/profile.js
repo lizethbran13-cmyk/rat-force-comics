@@ -21,7 +21,9 @@ function paint() {
     el("p", { class: "kicker" }, "Your stuff"),
     el("h1", {}, "Redo Points"),
     el("p", { class: "profile-points" }, String(state.points)),
-    el("p", {}, `New readers start with ${STARTING_POINTS} Redo Points. Issue 1 is always free. Finish a comic for ${FINISH_REWARD} Redo Points, once each. Arcade scores turn into Redo Points until the daily cap.`),
+    el("p", {}, `New readers start with ${STARTING_POINTS} Redo Points. Issue 1 is always free. Finish a comic for ${FINISH_REWARD} Redo Points, once each. A daily visit and reading badges add a little more. Arcade scores turn into Redo Points until the daily cap.`),
+    el("p", {}, `Reading streak: ${state.streak?.count || 0} day${state.streak?.count === 1 ? "" : "s"}.`),
+    el("p", {}, `Badges: ${Object.keys(state.badges || {}).length ? Object.keys(state.badges).join(", ") : "none yet"}.`),
     el("h2", {}, "Accessories"),
     owned.length
       ? el("div", { class: "card-grid" }, ...owned.map((item) => {
