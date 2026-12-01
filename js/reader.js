@@ -25,6 +25,7 @@ let view = null;
 let mode = "3d";
 let band = -1;
 let webgl = false;
+let mountToken = 0;
 
 function hasWebGL() {
   try {
@@ -89,26 +90,37 @@ function startIndex() {
 }
 
 async function mount(nextMode) {
+  const token = ++mountToken;
   view?.destroy();
   view = null;
   mode = nextMode === "flat" || !webgl ? "flat" : "3d";
   paintToggle();
   canvas.hidden = mode !== "3d";
   flatRoot.hidden = mode !== "flat";
+  const report = (index, total) => {
+    if (token !== mountToken) return;
+    onPage(index, total);
+  };
   if (mode === "3d") {
     try {
-      view = await mountBook(canvas, {
+      const book = await mountBook(canvas, {
         pages,
         cover: comic.cover,
         title: comic.title,
         issue: comic.status === "sample" ? "Sample" : `Issue ${comic.issue}`,
         start: startIndex(),
         theme: equippedTheme(itemEquipped),
-        onPage,
+        onPage: report,
         onStatus() {},
       });
+      if (token !== mountToken) {
+        book.destroy();
+        return;
+      }
+      view = book;
       return;
     } catch {
+      if (token !== mountToken) return;
       toast("3D isn't available in this browser. Switched to Read Only.");
       mode = "flat";
       canvas.hidden = true;
@@ -116,7 +128,8 @@ async function mount(nextMode) {
       paintToggle();
     }
   }
-  view = mountFlat(flatRoot, { pages, start: startIndex(), onPage });
+  if (token !== mountToken) return;
+  view = mountFlat(flatRoot, { pages, start: startIndex(), onPage: report });
 }
 
 async function boot() {
