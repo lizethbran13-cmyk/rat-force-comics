@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1350" viewBox="0 0 900 1350">
+  <rect width="900" height="1350" fill="#050505"/>
+  <clipPath id="a"><rect x="38" y="34" width="824" height="340"/></clipPath>
+  <g clip-path="url(#a)">
+    <rect width="900" height="400" fill="#2436c9"/>
+    <rect y="180" width="900" height="220" fill="#ff7a3d"/>
+    <rect y="250" width="900" height="160" fill="#7a4bff"/>
+    <circle cx="680" cy="110" r="70" fill="#fff4c2"/>
+    <circle cx="666" cy="99.5" r="12.6" fill="#ffe08a"/>
+    <circle cx="695.4" cy="117" r="7" fill="#ffe08a"/>
+    <circle cx="112" cy="142" r="2" fill="#fff"/><circle cx="136" cy="106" r="3" fill="#fff"/><circle cx="440" cy="66" r="4" fill="#fff"/><circle cx="488" cy="94" r="2" fill="#fff"/><circle cx="128" cy="38" r="3" fill="#fff"/><circle cx="504" cy="110" r="4" fill="#fff"/><circle cx="448" cy="58" r="2" fill="#fff"/><circle cx="736" cy="58" r="3" fill="#fff"/><circle cx="184" cy="106" r="4" fill="#fff"/><circle cx="336" cy="90" r="2" fill="#fff"/><circle cx="360" cy="42" r="3" fill="#fff"/><circle cx="416" cy="98" r="4" fill="#fff"/><circle cx="600" cy="38" r="2" fill="#fff"/><circle cx="784" cy="138" r="3" fill="#fff"/><circle cx="232" cy="70" r="4" fill="#fff"/><circle cx="416" cy="158" r="2" fill="#fff"/><circle cx="464" cy="166" r="3" fill="#fff"/><circle cx="328" cy="86" r="4" fill="#fff"/>
+    <polygon points="40,360 120,180 190,360" fill="#2a2158"/>
+    <polygon points="160,360 280,140 390,360" fill="#3a2d78"/>
+    <polygon points="360,360 470,190 590,360" fill="#241a4a"/>
+    <polygon points="540,360 690,150 820,360" fill="#322460"/>
+    <rect x="150" y="200" width="8" height="10" fill="#ffe14a"/><rect x="168" y="200" width="8" height="10" fill="#ff7ab6"/><rect x="186" y="200" width="8" height="10" fill="#ffe14a"/><rect x="204" y="200" width="8" height="10" fill="#ff7ab6"/><rect x="222" y="200" width="8" height="10" fill="#ffe14a"/><rect x="150" y="222" width="8" height="10" fill="#ff7ab6"/><rect x="168" y="222" width="8" height="10" fill="#ff7ab6"/><rect x="186" y="222" width="8" height="10" fill="#ff7ab6"/><rect x="204" y="222" width="8" height="10" fill="#ff7ab6"/><rect x="222" y="222" width="8" height="10" fill="#ff7ab6"/><rect x="150" y="244" width="8" height="10" fill="#ff7ab6"/><rect x="168" y="244" width="8" height="10" fill="#ff7ab6"/><rect x="186" y="244" width="8" height="10" fill="#ff7ab6"/><rect x="204" y="244" width="8" height="10" fill="#ff7ab6"/><rect x="222" y="244" width="8" height="10" fill="#ff7ab6"/><rect x="150" y="266" width="8" height="10" fill="#ff7ab6"/><rect x="168" y="266" width="8" height="10" fill="#ff7ab6"/><rect x="186" y="266" width="8" height="10" fill="#ff7ab6"/><rect x="204" y="266" width="8" height="10" fill="#ff7ab6"/><rect x="222" y="266" width="8" height="10" fill="#ff7ab6"/><rect x="150" y="288" width="8" height="10" fill="#ff7ab6"/><rect x="168" y="288" width="8" height="10" fill="#ff7ab6"/><rect x="186" y="288" width="8" height="10" fill="#ff7ab6"/><rect x="204" y="288" width="8" height="10" fill="#ff7ab6"/><rect x="222" y="288" width="8" height="10" fill="#ff7ab6"/>
+    <rect x="500" y="210" width="8" height="10" fill="#ffe14a"/><rect x="518" y="210" width="8" height="10" fill="#ff7ab6"/><rect x="536" y="210" width="8" height="10" fill="#ffe14a"/><rect x="554" y="210" width="8" height="10" fill="#ff7ab6"/><rect x="500" y="232" width="8" height="10" fill="#ff7ab6"/><rect x="518" y="232" width="8" height="10" fill="#ff7ab6"/><rect x="536" y="232" width="8" height="10" fill="#ff7ab6"/><rect x="554" y="232" width="8" height="10" fill="#ff7ab6"/><rect x="500" y="254" width="8" height="10" fill="#ff7ab6"/><rect x="518" y="254" width="8" height="10" fill="#ff7ab6"/><rect x="536" y="254" width="8" height="10" fill="#ff7ab6"/><rect x="554" y="254" width="8" height="10" fill="#ff7ab6"/><rect x="500" y="276" width="8" height="10" fill="#ff7ab6"/><rect x="518" y="276" width="8" height="10" fill="#ff7ab6"/><rect x="536" y="276" width="8" height="10" fill="#ff7ab6"/><rect x="554" y="276" width="8" height="10" fill="#ff7ab6"/>
+    <rect x="400" y="250" width="70" height="18" fill="#e7d7b1"/>
+    <rect x="424" y="200" width="22" height="50" fill="#e7d7b1"/>
+    <circle cx="410" cy="246" r="5" fill="#ffc933"/>
+    <circle cx="448" cy="250" r="4" fill="#ffc933"/>
+    <circle cx="430" cy="258" r="3" fill="#ffe14a"/>
+  </g>
+  <rect x="28" y="24" width="844" height="360" fill="none" stroke="#050505" stroke-width="14"/>
+<clipPath id="b"><rect x="38" y="414" width="824" height="380"/></clipPath>
+  <g clip-path="url(#b)">
+    <rect width="900" height="900" fill="#5b4dff"/>
+    <circle cx="120" cy="80" r="40" fill="#ffe14a"/>
+    <rect y="250" width="900" height="200" fill="#3a2a78"/>
+    <rect y="300" width="900" height="30" fill="#ff5d8f"/>
+    <g transform="translate(640 760) scale(-1.45 1.45)">
+    <path d="M-8,-48 C-46,-30 -78,-70 -58,-102" fill="none" stroke="#d7b89a" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-68" rx="50" ry="40" fill="#d7b89a"/>
+    <ellipse cx="8" cy="-74" rx="26" ry="28" fill="#f6e7d4"/>
+    <circle cx="12" cy="-126" r="36" fill="#d7b89a"/>
+    <circle cx="-8" cy="-160" r="15" fill="#d7b89a"/>
+    <circle cx="30" cy="-162" r="15" fill="#d7b89a"/>
+    <circle cx="-8" cy="-158" r="7" fill="#f4a6b8"/>
+    <circle cx="30" cy="-160" r="7" fill="#f4a6b8"/>
+    <ellipse cx="38" cy="-114" rx="18" ry="12" fill="#f6e7d4"/>
+    <circle cx="50" cy="-112" r="5.5" fill="#ff5d8f"/>
+    <circle cx="0" cy="-132" r="7" fill="#fff"/>
+    <circle cx="24" cy="-132" r="7" fill="#fff"/>
+    <circle cx="2" cy="-132" r="3.2" fill="#2f6bff"/>
+    <circle cx="26" cy="-132" r="3.2" fill="#2f6bff"/>
+    <path d="M-18,-96 L-62,-36 L-8,-62 Z" fill="#e23b3b"/>
+  </g>
+  </g>
+  <rect x="28" y="404" width="844" height="400" fill="none" stroke="#050505" stroke-width="14"/>
+<clipPath id="c"><rect x="38" y="834" width="390" height="470"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="500" height="600" fill="#1f9d55"/>
+    <rect y="360" width="500" height="160" fill="#146b3a"/>
+    <rect x="40" y="40" width="140" height="220" fill="#16324f"/>
+    <g transform="translate(230 1240) scale(1.2 1.2)">
+    <path d="M-8,-48 C-46,-30 -78,-70 -58,-102" fill="none" stroke="#7a5a48" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-68" rx="50" ry="40" fill="#7a5a48"/>
+    <ellipse cx="8" cy="-74" rx="26" ry="28" fill="#e7cbb0"/>
+    <circle cx="12" cy="-126" r="36" fill="#7a5a48"/>
+    <circle cx="-8" cy="-160" r="15" fill="#7a5a48"/>
+    <circle cx="30" cy="-162" r="15" fill="#7a5a48"/>
+    <circle cx="-8" cy="-158" r="7" fill="#f4a6b8"/>
+    <circle cx="30" cy="-160" r="7" fill="#f4a6b8"/>
+    <ellipse cx="38" cy="-114" rx="18" ry="12" fill="#e7cbb0"/>
+    <circle cx="50" cy="-112" r="5.5" fill="#ff5d8f"/>
+    <circle cx="0" cy="-132" r="7" fill="#fff"/>
+    <circle cx="24" cy="-132" r="7" fill="#fff"/>
+    <circle cx="2" cy="-132" r="3.2" fill="#f5c542"/>
+    <circle cx="26" cy="-132" r="3.2" fill="#f5c542"/>
+    <path d="M-16,-158 L22,-176 L14,-138 Z" fill="#1f9d55"/>
+         <circle cx="0" cy="-132" r="9" fill="#161616"/>
+         <path d="M-2,-132 Q-28,-150 -8,-108" fill="none" stroke="#161616" stroke-width="4"/>
+         <circle cx="34" cy="-118" r="6" fill="none" stroke="#ffc400" stroke-width="3"/>
+  </g>
+  </g>
+  <rect x="28" y="824" width="410" height="490" fill="none" stroke="#050505" stroke-width="14"/>
+<clipPath id="d"><rect x="472" y="834" width="390" height="470"/></clipPath>
+  <g clip-path="url(#d)">
+    <rect width="500" height="600" fill="#7a5cff"/>
+    <circle cx="300" cy="80" r="36" fill="#b9f3ff"/>
+    <rect x="250" y="120" width="90" height="60" rx="8" fill="#241a4a"/>
+    <rect x="262" y="132" width="66" height="36" fill="#7fd4ff"/>
+    <g transform="translate(680 1240) scale(-1.2 1.2)">
+    <path d="M-8,-48 C-46,-30 -78,-70 -58,-102" fill="none" stroke="#f7f8fc" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-68" rx="50" ry="40" fill="#f7f8fc"/>
+    <ellipse cx="8" cy="-74" rx="26" ry="28" fill="#ffffff"/>
+    <circle cx="12" cy="-126" r="36" fill="#f7f8fc"/>
+    <circle cx="-8" cy="-160" r="15" fill="#f7f8fc"/>
+    <circle cx="30" cy="-162" r="15" fill="#f7f8fc"/>
+    <circle cx="-8" cy="-158" r="7" fill="#f4a6b8"/>
+    <circle cx="30" cy="-160" r="7" fill="#f4a6b8"/>
+    <ellipse cx="38" cy="-114" rx="18" ry="12" fill="#ffffff"/>
+    <circle cx="50" cy="-112" r="5.5" fill="#ff5d8f"/>
+    <circle cx="0" cy="-132" r="7" fill="#fff"/>
+    <circle cx="24" cy="-132" r="7" fill="#fff"/>
+    <circle cx="2" cy="-132" r="3.2" fill="#1a7bff"/>
+    <circle cx="26" cy="-132" r="3.2" fill="#1a7bff"/>
+    <circle cx="0" cy="-132" r="10" fill="none" stroke="#ff8a2a" stroke-width="4"/>
+         <circle cx="24" cy="-132" r="10" fill="none" stroke="#ff8a2a" stroke-width="4"/>
+         <path d="M10,-132 H14" stroke="#ff8a2a" stroke-width="4"/>
+         <rect x="-16" y="-78" width="22" height="16" rx="3" fill="#7a5cff"/>
+  </g>
+  </g>
+  <rect x="462" y="824" width="410" height="490" fill="none" stroke="#050505" stroke-width="14"/>
+</svg>

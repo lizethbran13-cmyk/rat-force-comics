@@ -1,0 +1,292 @@
+{
+  "id": "sample-000",
+  "title": "Sample: The Night the Cheese Vanished",
+  "pages": [
+    {
+      "image": "comics/sample-000/p01.svg",
+      "panels": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 94,
+          "h": 27
+        },
+        {
+          "x": 3,
+          "y": 30,
+          "w": 94,
+          "h": 30
+        },
+        {
+          "x": 3,
+          "y": 61,
+          "w": 46,
+          "h": 36
+        },
+        {
+          "x": 51,
+          "y": 61,
+          "w": 46,
+          "h": 36
+        }
+      ],
+      "bubbles": [
+        {
+          "type": "caption",
+          "speaker": null,
+          "text": "SAMPLE. The night the cheese vanished.",
+          "x": 5,
+          "y": 3,
+          "w": 48,
+          "tail": null
+        },
+        {
+          "type": "sfx",
+          "speaker": null,
+          "text": "GONE!",
+          "x": 67,
+          "y": 5,
+          "w": 24,
+          "tail": null
+        },
+        {
+          "type": "speech",
+          "speaker": "Luna",
+          "text": "The grand cheese is gone!",
+          "x": 8,
+          "y": 32,
+          "w": 38,
+          "tail": {
+            "x": 63,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "Pi-rat",
+          "text": "I smell a trail.",
+          "x": 6,
+          "y": 64,
+          "w": 28,
+          "tail": {
+            "x": 32,
+            "y": 82
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "Snowie",
+          "text": "My tracker can help.",
+          "x": 56,
+          "y": 64,
+          "w": 31,
+          "tail": {
+            "x": 69,
+            "y": 82
+          }
+        }
+      ]
+    },
+    {
+      "image": "comics/sample-000/p02.svg",
+      "panels": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 94,
+          "h": 47
+        },
+        {
+          "x": 3,
+          "y": 51,
+          "w": 46,
+          "h": 47
+        },
+        {
+          "x": 51,
+          "y": 51,
+          "w": 46,
+          "h": 47
+        }
+      ],
+      "bubbles": [
+        {
+          "type": "caption",
+          "speaker": null,
+          "text": "The alley keeps their secret.",
+          "x": 5,
+          "y": 3,
+          "w": 47,
+          "tail": null
+        },
+        {
+          "type": "sfx",
+          "speaker": null,
+          "text": "TIP TAP",
+          "x": 62,
+          "y": 6,
+          "w": 28,
+          "tail": null
+        },
+        {
+          "type": "speech",
+          "speaker": "Luna",
+          "text": "Stay close, team.",
+          "x": 48,
+          "y": 19,
+          "w": 33,
+          "tail": {
+            "x": 36,
+            "y": 33
+          }
+        },
+        {
+          "type": "thought",
+          "speaker": "Pi-rat",
+          "text": "Too quiet for a cat.",
+          "x": 8,
+          "y": 54,
+          "w": 31,
+          "tail": {
+            "x": 16,
+            "y": 80
+          }
+        }
+      ]
+    },
+    {
+      "image": "comics/sample-000/p03.svg",
+      "panels": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 94,
+          "h": 39
+        },
+        {
+          "x": 3,
+          "y": 42,
+          "w": 46,
+          "h": 56
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "w": 46,
+          "h": 56
+        }
+      ],
+      "bubbles": [
+        {
+          "type": "caption",
+          "speaker": null,
+          "text": "Snowie measures. She does not guess.",
+          "x": 5,
+          "y": 3,
+          "w": 51,
+          "tail": null
+        },
+        {
+          "type": "sfx",
+          "speaker": null,
+          "text": "BEEP!",
+          "x": 69,
+          "y": 7,
+          "w": 22,
+          "tail": null
+        },
+        {
+          "type": "speech",
+          "speaker": "Snowie",
+          "text": "It is under the docks.",
+          "x": 7,
+          "y": 44,
+          "w": 33,
+          "tail": {
+            "x": 36,
+            "y": 75
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "Luna",
+          "text": "Then we go together.",
+          "x": 56,
+          "y": 46,
+          "w": 33,
+          "tail": {
+            "x": 69,
+            "y": 76
+          }
+        }
+      ]
+    },
+    {
+      "image": "comics/sample-000/p04.svg",
+      "panels": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 94,
+          "h": 96
+        }
+      ],
+      "bubbles": [
+        {
+          "type": "caption",
+          "speaker": null,
+          "text": "Three rats. One team.",
+          "x": 5,
+          "y": 4,
+          "w": 40,
+          "tail": null
+        },
+        {
+          "type": "sfx",
+          "speaker": null,
+          "text": "YES!",
+          "x": 69,
+          "y": 6,
+          "w": 22,
+          "tail": null
+        },
+        {
+          "type": "speech",
+          "speaker": "Luna",
+          "text": "Rat Force, together!",
+          "x": 33,
+          "y": 27,
+          "w": 38,
+          "tail": {
+            "x": 59,
+            "y": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "Pi-rat",
+          "text": "Heh. Found it.",
+          "x": 6,
+          "y": 39,
+          "w": 28,
+          "tail": {
+            "x": 28,
+            "y": 71
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "Snowie",
+          "text": "The tracker was right.",
+          "x": 62,
+          "y": 37,
+          "w": 31,
+          "tail": {
+            "x": 72,
+            "y": 71
+          }
+        }
+      ]
+    }
+  ]
+}
