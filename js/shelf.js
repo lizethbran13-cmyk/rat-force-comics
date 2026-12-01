@@ -1,64 +1,58 @@
-import { issueLabel, loadCatalog, visibleComics } from "./catalog.js";
-import { itemEquipped, priceOf } from "./store.js";
-import { el, mountChrome, priceLabel } from "./ui.js";
+import { loadCatalog, visibleComics } from "./catalog.js";
+import { canRead, itemEquipped, priceOf } from "./store.js";
+import { mountShelf } from "./shelf3d.js";
+import { el, mountChrome, priceLabel, toast } from "./ui.js";
 
 mountChrome();
 
-const root = document.querySelector("#bays");
+const canvas = document.querySelector("#shelf-view");
 const note = document.querySelector("#shelf-note");
 
-function columns() {
-  const width = document.querySelector(".wrap").clientWidth;
-  if (width >= 980) return 5;
-  if (width >= 720) return 4;
-  return 3;
-}
-
-function chunk(list, size) {
-  const rows = [];
-  for (let i = 0; i < list.length; i += size) rows.push(list.slice(i, i + size));
-  return rows;
-}
-
-function book(comic) {
-  const price = priceOf(comic);
-  return el("a", { class: "tome", href: `issue.html?id=${encodeURIComponent(comic.id)}` },
-    el("span", { class: "tome-book" }, el("img", { src: comic.cover, alt: "" })),
-    el("span", { class: "tome-name" }, comic.title),
-    el("span", { class: "tome-meta" }, `${issueLabel(comic)} · ${priceLabel(price)}`)
-  );
-}
-
-let comics = [];
-let ready = false;
-
-function paint() {
-  if (!ready) return;
-  if (!comics.length) {
-    root.replaceChildren(el("p", { class: "empty" }, "Nothing is standing on the shelf yet."));
-    return;
-  }
-  const cheese = itemEquipped("cheese-wheel");
-  root.replaceChildren(...chunk(comics, columns()).map((row) => el("div", { class: "bay" },
-    el("div", { class: "bay-row" }, ...row.map(book)),
-    el("div", { class: "plank" }, cheese ? el("span", { class: "cheese", role: "img", "aria-label": "Cheese wheel" }) : null)
-  )));
-}
-
 async function boot() {
+  let catalog;
   try {
-    const catalog = await loadCatalog();
-    comics = visibleComics(catalog);
-    ready = true;
-    if (catalog.realExists) {
-      note.textContent = "Real issues are on the shelf. The sample stays in the files, out of the way.";
-    }
+    catalog = await loadCatalog();
   } catch {
-    root.replaceChildren(el("p", { class: "empty" }, "The shelf could not be loaded."));
+    note.textContent = "The shelf could not be loaded.";
     return;
   }
-  paint();
+  const readable = visibleComics(catalog);
+  const upcoming = catalog.comics.filter((comic) => comic.status === "upcoming");
+  const books = [
+    ...readable.map((comic) => ({
+      id: comic.id,
+      title: comic.title,
+      cover: comic.cover,
+      locked: !canRead(comic),
+      kicker: canRead(comic) ? "" : priceLabel(priceOf(comic)),
+    })),
+    ...upcoming.map((comic) => ({
+      id: comic.id,
+      title: comic.title,
+      cover: comic.cover,
+      locked: true,
+      kicker: "Soon",
+    })),
+  ];
+  if (!books.length) {
+    note.textContent = "Nothing is standing on the shelf yet.";
+    return;
+  }
+  if (catalog.realExists) note.textContent = "Swipe the shelf. Tap a book and it comes off the shelf into the reader. The sample stays filed away.";
+  try {
+    mountShelf(canvas, {
+      books,
+      decorated: itemEquipped("cheese-wheel"),
+      onOpen(book) {
+        window.location.href = `read.html?id=${encodeURIComponent(book.id)}`;
+      },
+      onLocked(book) {
+        toast(book.kicker === "Soon" ? "That issue is still on the way." : `Locked. ${book.kicker}.`);
+      },
+    });
+  } catch {
+    canvas.replaceWith(el("p", {}, "The 3D shelf needs WebGL."));
+  }
 }
 
-window.addEventListener("resize", paint);
 boot();

@@ -1,4 +1,4 @@
-import { mountCheese, mountMaze, mountRunner } from "./games.js";
+import { mountCheese, mountMaze, mountRunner, mountStar } from "./games.js";
 import { ARCADE_DAILY_CAP, getState, recordArcade, subscribe } from "./store.js";
 import { el, mountChrome, toast } from "./ui.js";
 
@@ -25,6 +25,13 @@ const GAMES = [
     every: 25,
     how: "Tap to jump. You get a second jump in the air. Grab cheese and hop the crates.",
     mount: mountRunner,
+  },
+  {
+    id: "star",
+    title: "Star Swing",
+    every: 20,
+    how: "Pi-rat swings on his own. Tap when he lines up with a star.",
+    mount: mountStar,
   },
 ];
 

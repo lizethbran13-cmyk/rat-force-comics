@@ -3,6 +3,7 @@ const KEY = "ratforce-redo-v1";
 export const STARTING_POINTS = 40;
 export const FINISH_REWARD = 15;
 export const ARCADE_DAILY_CAP = 25;
+export const DAILY_BONUS = 5;
 
 function defaultState() {
   return {
@@ -14,7 +15,11 @@ function defaultState() {
     seen: {},
     resume: {},
     arcade: { date: "", earned: 0 },
-    best: { cheese: 0, maze: 0, runner: 0 },
+    best: { cheese: 0, maze: 0, runner: 0, star: 0 },
+    played: {},
+    badges: {},
+    streak: { last: "", count: 0 },
+    login: "",
     suggestions: [],
   };
 }
@@ -41,7 +46,14 @@ function sanitize(data) {
       cheese: num(data.best?.cheese),
       maze: num(data.best?.maze),
       runner: num(data.best?.runner),
+      star: num(data.best?.star),
     },
+    played: data.played && typeof data.played === "object" ? data.played : {},
+    badges: data.badges && typeof data.badges === "object" ? data.badges : {},
+    streak: data.streak && typeof data.streak === "object"
+      ? { last: String(data.streak.last || ""), count: num(data.streak.count) }
+      : { last: "", count: 0 },
+    login: typeof data.login === "string" ? data.login : "",
     suggestions: Array.isArray(data.suggestions) ? data.suggestions : [],
   };
 }
@@ -129,6 +141,7 @@ export function buyItem(id, price, siblingIds = []) {
     if (state.items[sib]) state.items[sib] = { ...state.items[sib], equipped: false };
   }
   state.items = { ...state.items, [id]: { owned: true, equipped: true } };
+  grantBadge("collector", 5, "");
   save();
   return { ok: true, price: cost };
 }
@@ -148,24 +161,59 @@ export function toggleEquip(id, siblingIds = []) {
   save();
 }
 
+function grantBadge(id, points, label) {
+  if (state.badges[id]) return "";
+  state.badges = { ...state.badges, [id]: true };
+  state.points += points;
+  return label;
+}
+
+function yesterdayStamp(date = new Date()) {
+  const copy = new Date(date.getFullYear(), date.getMonth(), date.getDate() - 1);
+  return todayStamp(copy);
+}
+
 export function markPage(comicId, pageIndex, pageCount) {
   const seen = new Set(Array.isArray(state.seen[comicId]) ? state.seen[comicId] : []);
   seen.add(pageIndex);
   state.seen = { ...state.seen, [comicId]: [...seen] };
   state.resume = { ...state.resume, [comicId]: pageIndex };
   let reward = 0;
+  const notes = [];
+  const first = grantBadge("first-page", 5, "Badge: first page. +5 Redo Points.");
+  if (first) notes.push(first);
+  const today = todayStamp();
+  if (state.streak.last !== today) {
+    const count = state.streak.last === yesterdayStamp() ? state.streak.count + 1 : 1;
+    state.streak = { last: today, count };
+    const streak = count >= 3 ? grantBadge("streak-3", 10, "Badge: three-day reading streak. +10 Redo Points.") : "";
+    if (streak) notes.push(streak);
+  }
   if (seen.size >= pageCount && pageCount > 0 && !state.finished[comicId]) {
     state.finished = { ...state.finished, [comicId]: true };
     state.points += FINISH_REWARD;
     reward = FINISH_REWARD;
+    const done = grantBadge("finisher", 0, "");
+    if (done) notes.push(done);
   }
   save();
   return {
     reward,
+    badge: notes.filter(Boolean).join(" "),
+    streak: state.streak.count,
     finished: Boolean(state.finished[comicId]),
     seen: seen.size,
     total: pageCount,
   };
+}
+
+export function claimDaily() {
+  const today = todayStamp();
+  if (state.login === today) return 0;
+  state.login = today;
+  state.points += DAILY_BONUS;
+  save();
+  return DAILY_BONUS;
 }
 
 export function recordArcade(game, gameScore, redoPoints) {
@@ -180,6 +228,9 @@ export function recordArcade(game, gameScore, redoPoints) {
   if (score > (state.best[game] || 0)) {
     state.best = { ...state.best, [game]: score };
   }
+  state.played = { ...state.played, [game]: true };
+  const arcadeGames = ["cheese", "maze", "runner", "star"];
+  if (arcadeGames.every((id) => state.played[id])) grantBadge("player", 10, "");
   save();
   return {
     gained,
