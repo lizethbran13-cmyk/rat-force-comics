@@ -29,8 +29,13 @@
     <div class="reader-stage">
       <p class="sample-flag" data-sample hidden>SAMPLE</p>
       <canvas id="view" aria-label="3D comic book"></canvas>
+      <div id="flat" class="flat-reader" hidden></div>
     </div>
     <div class="controls">
+      <div class="mode-switch" role="group" aria-label="How to read">
+        <button type="button" data-pick="3d" aria-pressed="true">3D</button>
+        <button type="button" data-pick="flat" aria-pressed="false">Read Only</button>
+      </div>
       <p class="hint">Drag to orbit. Tap the book to open it. Swipe or tap a side to curl the page.</p>
       <button class="btn ghost" type="button" data-prev>Previous</button>
       <span class="count" data-count>1 / 1</span>

@@ -126,14 +126,63 @@ button { cursor: pointer; }
   touch-action: none;
 }
 
-.reader-stage canvas {
+.reader-stage canvas,
+.flat-reader {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  display: block;
   touch-action: none;
 }
+
+.reader-stage canvas { display: block; }
+
+.reader-stage canvas[hidden],
+.flat-reader[hidden] { display: none !important; }
+
+.flat-reader {
+  display: grid;
+  place-items: center;
+  background: #000;
+}
+
+.flat-page {
+  position: relative;
+  background: #fffdf8;
+}
+
+.flat-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.mode-switch {
+  display: inline-flex;
+  border: 1px solid #fff;
+}
+
+.mode-switch button {
+  min-height: 44px;
+  min-width: 88px;
+  padding: 0 12px;
+  background: #000;
+  color: #fff;
+  border: 0;
+  border-right: 1px solid #fff;
+  font-weight: 700;
+}
+
+.mode-switch button:last-child { border-right: 0; }
+
+.mode-switch button[aria-pressed="true"] {
+  background: #ffc400;
+  color: #000;
+}
+
+.reader[data-view="flat"] [data-straight],
+.reader[data-view="flat"] [data-zoom] { display: none; }
 
 .bar-links {
   display: none;

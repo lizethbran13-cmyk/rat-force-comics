@@ -1,10 +1,11 @@
 import { DAILY_BONUS, claimDaily, getState, subscribe } from "./store.js";
 
 const NEWS_KEY = "ratforce-news";
-const NEWS_ID = "grok-comics-1";
+const NEWS_ID = "grok-comics-2";
 
 const NEWS = [
   ["3D comic viewer", "Orbit a real book, open it, and curl the pages around the spine."],
+  ["Read Only", "A flat reader with crisp pages and speech bubbles. Switch it with 3D in the reader."],
   ["3D bookshelf", "Swipe the shelf and pull a book toward you."],
   ["3D accessories", "Drag the cape, eyepatch, goggles, and the rest to spin them."],
   ["Beta", "The site is marked beta while new pieces are still landing."],
