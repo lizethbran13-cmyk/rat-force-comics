@@ -5,6 +5,12 @@
       "title": "Rat Force",
       "description": "Three pet rats with capes and big hearts: Captain Whiskers (Luna), the one-eyed Rogue (Pi-rat) and the Brain (Snowie) protect their desert home and their friends Candy, Torty and the orange tabby next door. New issue every other Friday.",
       "cover": "comics/rat-force-001/cover.jpg"
+    },
+    {
+      "id": "alley-lights",
+      "title": "Alley Lights",
+      "description": "A new series is warming up in the tunnels. Coming soon.",
+      "cover": ""
     }
   ],
   "comics": [
@@ -29,6 +35,17 @@
       "cover": null,
       "description": "Coming soon",
       "status": "upcoming"
+    },
+    {
+      "id": "sample-000",
+      "series": "rat-force",
+      "issue": 0,
+      "title": "Sample: The Night the Cheese Vanished",
+      "releaseDate": "2026-11-20",
+      "price": 0,
+      "cover": "comics/sample-000/cover.svg",
+      "description": "A sample issue for trying the reader. Hidden from the shelf once a real comic is available.",
+      "status": "sample"
     }
   ]
 }

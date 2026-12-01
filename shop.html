@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Rat Force Comics. Three rats, one team, and a shelf you can read on your phone.">
+  <title>Shop · Rat Force Comics</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="">
+  <header class="bar">
+    <a class="brand" href="index.html">Rat Force</a>
+    <nav class="bar-links" aria-label="Primary"><a href="index.html">Home</a><a href="shelf.html">Shelf</a><a href="shop.html" aria-current="page">Shop</a><a href="arcade.html">Arcade</a><a href="suggest.html">Ideas</a><a href="about.html">Team</a></nav>
+    <a class="points" href="profile.html" aria-label="Redo Points"><span data-points>0</span><span class="points-label">Redo Points</span></a>
+    <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+  <div class="menu" id="menu" data-panel hidden>
+    <nav aria-label="Mobile"><a href="index.html">Home</a><a href="shelf.html">Shelf</a><a href="shop.html" aria-current="page">Shop</a><a href="arcade.html">Arcade</a><a href="suggest.html">Ideas</a><a href="about.html">Team</a><a href="profile.html">Your stuff</a></nav>
+  </div>
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">Shop</p>
+      <h1>Redo Points</h1>
+      <p class="lede">Spend Redo Points on comics and 3D gear. Issue 1 is always free. What you buy stays on this phone.</p>
+    </section>
+    <h2>Accessories</h2>
+    <div id="gear" class="shop-grid"></div>
+    <h2>Comics</h2>
+    <div id="comics" class="card-grid"></div>
+  </main>
+  <footer class="foot">Rat Force Comics · Made for David and his family</footer>
+  <script type="module" src="js/shop.js"></script>
+</body>
+</html>
